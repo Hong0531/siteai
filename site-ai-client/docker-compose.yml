@@ -1,0 +1,19 @@
+version: '3.8'
+
+services:
+  site-ai-client:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: site-ai-client
+    ports:
+      - "6011:6011" # 호스트 6011 -> 컨테이너 6011 (외부 Nginx가 여기로 프록시)
+    environment:
+      - NODE_ENV=production
+    restart: unless-stopped
+    networks:
+      - site-ai-network
+
+networks:
+  site-ai-network:
+    driver: bridge
