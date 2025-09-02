@@ -1,0 +1,3 @@
+[submodule "site-ai-server"]
+	path = site-ai-server
+	url = https://github.com/Hong0531/site-ai-server.git
