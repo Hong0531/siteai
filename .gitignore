@@ -1,0 +1,135 @@
+# 환경 변수 파일 (보안 중요!)
+.env
+.env.local
+.env.production
+.env.staging
+.env.development
+env.example
+
+# 로그 파일
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# 임시 파일
+*.tmp
+*.temp
+.tmp/
+.temp/
+
+# IDE 및 에디터 파일
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS 생성 파일
+.DS_Store
+Thumbs.db
+
+# 데이터베이스 파일
+*.sqlite
+*.db
+*.sql
+
+# 백업 파일
+*.bak
+*.backup
+
+# 보안 관련
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+*.p8
+*.mobileprovision
+
+# 업로드 파일
+uploads/
+public/uploads/
+
+# 테스트 파일
+test-*.html
+public/test-*.html
+
+# 의존성
+node_modules/
+
+# 빌드 아티팩트
+build/
+dist/
+.quasar/
+
+# Docker 관련
+.dockerignore
+docker-compose.override.yml
+
+# SSL 인증서
+ssl/
+certs/
+
+# 백업 및 아카이브
+*.tar
+*.gz
+*.zip
+*.rar
+
+# 캐시 파일
+.cache/
+.parcel-cache/
+
+# 임시 디렉토리
+tmp/
+temp/
+
+# 프로덕션 설정 파일
+config/production.js
+config/staging.js
+
+# 로컬 개발 설정
+.local
+.local.*
+
+# 패키지 매니저 캐시
+.npm
+.yarn
+.pnpm-store
+
+# 런타임 파일
+.pids
+*.pid
+*.seed
+*.pid.lock
+
+# 커버리지 디렉토리
+coverage/
+.nyc_output
+
+# ESLint 캐시
+.eslintcache
+
+# TypeScript 캐시
+*.tsbuildinfo
+
+# Next.js
+.next/
+out/
+
+# Nuxt.js
+.nuxt/
+dist/
+
+# Gatsby
+.cache/
+public
+
+# Storybook
+storybook-static
+
+# Temporary folders
+.tmp/
+.temp/
