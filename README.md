@@ -105,9 +105,8 @@ npm run dev
 
 ## 📖 상세 문서
 
-- [클라이언트 문서](./site-ai-client/README.md)
-- [서버 문서](./site-ai-server/README.md)
-- [API 문서](./site-ai-server/README.md#-api-문서)
+- [클라이언트 문서](https://github.com/Hong0531/site-ai-client#readme)
+- [서버 문서](https://github.com/Hong0531/site-ai-server#readme)
 
 ---
 
